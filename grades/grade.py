@@ -9,6 +9,8 @@ def grade_admis(grade):
   else:
     return "non admis"
 
+#l'utilisateur entre sa note
 grade = float(input("Enter your grade: "))
 result = grade_admis(grade)
+#on affiche le résultat si il est admis ou non
 print(f"Your result is: {result}")
